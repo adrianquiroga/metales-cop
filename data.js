@@ -4353,10 +4353,26 @@ window.METALES_DATA = [
   },
   {
     "fecha": "2026-11-20",
-    "oro_usd": 3539.0,
-    "plata_usd": 41.08,
+    "oro_usd": 3515.4,
+    "plata_usd": 41.03,
     "trm": 3428.83,
-    "oro_cop_g": 390137.4,
-    "plata_cop_g": 4528.64
+    "oro_cop_g": 387535.74,
+    "plata_cop_g": 4523.68
+  },
+  {
+    "fecha": "2026-11-23",
+    "oro_usd": 3651.4,
+    "plata_usd": 43.15,
+    "trm": 3309.52,
+    "oro_cop_g": 388522.45,
+    "plata_cop_g": 4591.0
+  },
+  {
+    "fecha": "2026-11-24",
+    "oro_usd": 3619.8,
+    "plata_usd": 42.03,
+    "trm": 3504.99,
+    "oro_cop_g": 407908.19,
+    "plata_cop_g": 4735.72
   }
 ];
