@@ -4409,10 +4409,18 @@
   },
   {
     "fecha": "2026-12-01",
-    "oro_usd": 3686.6,
-    "plata_usd": 44.4,
-    "trm": 3496.72,
-    "oro_cop_g": 414455.54,
-    "plata_cop_g": 4991.54
+    "oro_usd": 3627.7,
+    "plata_usd": 42.8,
+    "trm": 3505.77,
+    "oro_cop_g": 408889.39,
+    "plata_cop_g": 4823.9
+  },
+  {
+    "fecha": "2026-12-02",
+    "oro_usd": 3676.4,
+    "plata_usd": 44.62,
+    "trm": 3477.74,
+    "oro_cop_g": 411065.39,
+    "plata_cop_g": 4989.61
   }
 ]
