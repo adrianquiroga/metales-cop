@@ -4433,10 +4433,10 @@ window.METALES_DATA = [
   },
   {
     "fecha": "2026-12-04",
-    "oro_usd": 3673.4,
-    "plata_usd": 43.68,
-    "trm": 3524.53,
-    "oro_cop_g": 416255.98,
-    "plata_cop_g": 4949.65
+    "oro_usd": 3783.3,
+    "plata_usd": 46.12,
+    "trm": 3534.85,
+    "oro_cop_g": 429964.75,
+    "plata_cop_g": 5241.79
   }
 ];
